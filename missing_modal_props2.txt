@@ -1,0 +1,1132 @@
+src/components/academy/AcademyModals.tsx(3,23): error TS2307: Cannot find module 'react-hot-toast' or its corresponding type declarations.
+src/components/academy/AcademyModals.tsx(4,29): error TS2307: Cannot find module '../firebase' or its corresponding type declarations.
+src/components/academy/AcademyModals.tsx(11,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(12,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(13,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(14,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(15,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(16,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(17,18): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(18,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(19,18): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(20,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(21,16): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(22,17): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(23,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(24,19): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(25,26): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(26,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(27,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(28,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(29,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(30,14): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(31,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(32,26): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(33,28): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(34,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(35,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(36,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(37,29): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(38,15): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(39,18): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(40,18): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(41,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(42,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(43,15): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(44,18): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(45,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(46,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(47,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(48,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(49,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(50,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(51,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(52,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(53,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(54,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(55,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(56,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(57,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(58,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(59,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(60,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(61,29): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(62,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(63,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(64,17): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(65,19): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(66,18): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(67,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(68,18): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(69,17): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(70,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(71,17): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(72,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(73,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(74,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(75,26): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(76,14): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(77,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(78,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(79,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(80,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(81,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(82,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(83,31): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(84,30): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(85,30): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(86,30): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(87,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(88,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(89,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(90,19): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(91,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(92,29): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(93,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(94,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(95,26): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(96,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(97,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(98,29): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(99,31): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(100,28): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(101,27): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(102,32): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(103,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(104,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(105,32): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(106,27): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(107,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(108,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(109,18): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(110,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(111,28): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(112,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(113,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(114,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(115,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(116,27): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(117,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(118,29): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(119,28): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(120,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(121,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(122,28): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(123,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(124,34): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(125,33): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(126,33): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(127,31): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(128,30): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(129,28): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(130,28): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(131,29): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(132,33): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(133,28): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(134,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(135,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(136,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(137,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(138,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(139,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(140,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(141,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(142,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(143,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(144,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(145,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(146,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(147,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(148,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(149,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(150,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(151,25): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(152,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(153,30): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(154,27): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(155,31): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(156,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(157,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(158,29): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(159,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(160,30): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(161,23): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(162,29): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(163,19): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(164,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(165,19): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(166,19): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(167,19): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(168,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(169,18): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(170,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(171,19): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(172,19): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(173,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(174,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(175,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(176,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(177,19): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(178,22): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(179,18): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(180,27): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(181,24): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(182,28): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(183,12): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(184,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(185,16): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(186,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(187,26): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(188,21): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(189,27): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(190,20): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(191,26): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(192,12): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(193,15): error TS2451: Cannot redeclare block-scoped variable 'any'.
+src/components/academy/AcademyModals.tsx(197,12): error TS2304: Cannot find name 'showAddEvent'.
+src/components/academy/AcademyModals.tsx(199,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(200,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(202,54): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(204,15): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(205,15): error TS2304: Cannot find name 'setShowAddEvent'.
+src/components/academy/AcademyModals.tsx(206,15): error TS2304: Cannot find name 'setEventFormType'.
+src/components/academy/AcademyModals.tsx(207,15): error TS2304: Cannot find name 'setSelectedEventTeams'.
+src/components/academy/AcademyModals.tsx(208,15): error TS2304: Cannot find name 'setSelectedEventBranches'.
+src/components/academy/AcademyModals.tsx(209,15): error TS2304: Cannot find name 'setSelectedEventStaff'.
+src/components/academy/AcademyModals.tsx(210,15): error TS2304: Cannot find name 'setSelectedEventCoaches'.
+src/components/academy/AcademyModals.tsx(211,15): error TS2304: Cannot find name 'setEventCustomFields'.
+src/components/academy/AcademyModals.tsx(212,15): error TS2304: Cannot find name 'setEventAttendanceEnabled'.
+src/components/academy/AcademyModals.tsx(213,15): error TS2304: Cannot find name 'setEventIsPaid'.
+src/components/academy/AcademyModals.tsx(214,113): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(220,31): error TS2304: Cannot find name 'handleAddEvent'.
+src/components/academy/AcademyModals.tsx(224,41): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(224,113): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(228,34): error TS2304: Cannot find name 'eventFormType'.
+src/components/academy/AcademyModals.tsx(228,66): error TS2304: Cannot find name 'setEventFormType'.
+src/components/academy/AcademyModals.tsx(228,152): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(230,10): error TS2304: Cannot find name 'academyMetadata'.
+src/components/academy/AcademyModals.tsx(235,44): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(235,119): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(239,59): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(239,129): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(243,52): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(243,123): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(247,55): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(247,120): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(251,52): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(251,123): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(254,53): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(255,66): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(255,128): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(259,49): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(259,120): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(263,59): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(263,128): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(267,44): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(267,66): error TS2304: Cannot find name 'setShowAddEvent'.
+src/components/academy/AcademyModals.tsx(267,140): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(268,37): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(268,162): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(275,8): error TS2304: Cannot find name 'showAddBranch'.
+src/components/academy/AcademyModals.tsx(277,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(278,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(279,56): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(280,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(280,76): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(280,97): error TS2304: Cannot find name 'setShowAddBranch'.
+src/components/academy/AcademyModals.tsx(280,222): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(285,31): error TS2304: Cannot find name 'handleAddBranch'.
+src/components/academy/AcademyModals.tsx(289,50): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(290,42): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(290,113): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(293,50): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(294,42): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(294,113): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(297,50): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(298,45): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(298,119): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(301,50): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(302,44): error TS2304: Cannot find name 'branchGoogleMapLink'.
+src/components/academy/AcademyModals.tsx(302,82): error TS2304: Cannot find name 'setBranchGoogleMapLink'.
+src/components/academy/AcademyModals.tsx(302,223): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(304,10): error TS2304: Cannot find name 'branchGoogleMapLink'.
+src/components/academy/AcademyModals.tsx(306,27): error TS2304: Cannot find name 'getEmbedUrl'.
+src/components/academy/AcademyModals.tsx(306,39): error TS2304: Cannot find name 'branchGoogleMapLink'.
+src/components/academy/AcademyModals.tsx(311,50): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(312,24): error TS2304: Cannot find name 'branchManagerId'.
+src/components/academy/AcademyModals.tsx(312,58): error TS2304: Cannot find name 'setBranchManagerId'.
+src/components/academy/AcademyModals.tsx(312,137): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(314,12): error TS2304: Cannot find name 'staff'.
+src/components/academy/AcademyModals.tsx(321,46): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(324,46): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(324,66): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(329,8): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(333,55): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(333,135): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(337,47): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(337,119): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(342,53): error TS2304: Cannot find name 'setBranchSchedule'.
+src/components/academy/AcademyModals.tsx(342,75): error TS2304: Cannot find name 'branchSchedule'.
+src/components/academy/AcademyModals.tsx(344,14): error TS2304: Cannot find name 'branchSchedule'.
+src/components/academy/AcademyModals.tsx(346,74): error TS2304: Cannot find name 'branchSchedule'.
+src/components/academy/AcademyModals.tsx(346,119): error TS2304: Cannot find name 'setBranchSchedule'.
+src/components/academy/AcademyModals.tsx(349,91): error TS2304: Cannot find name 'branchSchedule'.
+src/components/academy/AcademyModals.tsx(349,142): error TS2304: Cannot find name 'setBranchSchedule'.
+src/components/academy/AcademyModals.tsx(351,89): error TS2304: Cannot find name 'branchSchedule'.
+src/components/academy/AcademyModals.tsx(351,138): error TS2304: Cannot find name 'setBranchSchedule'.
+src/components/academy/AcademyModals.tsx(352,55): error TS2304: Cannot find name 'setBranchSchedule'.
+src/components/academy/AcademyModals.tsx(352,73): error TS2304: Cannot find name 'branchSchedule'.
+src/components/academy/AcademyModals.tsx(355,14): error TS2304: Cannot find name 'branchSchedule'.
+src/components/academy/AcademyModals.tsx(360,13): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(361,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(362,55): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(362,71): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(368,81): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(368,125): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(372,93): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(372,142): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(374,26): error TS2304: Cannot find name 'staff'.
+src/components/academy/AcademyModals.tsx(381,96): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(381,149): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(385,88): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(385,133): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(389,96): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(389,149): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(392,41): error TS2304: Cannot find name 'getEmbedUrl'.
+src/components/academy/AcademyModals.tsx(399,80): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(399,215): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(403,84): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(403,143): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(406,101): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(406,166): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(408,99): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(408,162): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(409,82): error TS2304: Cannot find name 'branchCourts'.
+src/components/academy/AcademyModals.tsx(409,166): error TS2304: Cannot find name 'setBranchCourts'.
+src/components/academy/AcademyModals.tsx(422,44): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(422,66): error TS2304: Cannot find name 'setShowAddBranch'.
+src/components/academy/AcademyModals.tsx(422,141): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(423,37): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(423,162): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(431,8): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(433,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(434,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(436,53): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(437,47): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(439,52): error TS2304: Cannot find name 'setSelectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(439,184): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(450,49): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(452,36): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(452,72): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(456,53): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(460,53): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(467,40): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(467,76): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(470,88): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(471,78): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(479,49): error TS2304: Cannot find name 'staff'.
+src/components/academy/AcademyModals.tsx(479,74): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(479,133): error TS2304: Cannot find name 'staff'.
+src/components/academy/AcademyModals.tsx(479,158): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(487,20): error TS2304: Cannot find name 'teams'.
+src/components/academy/AcademyModals.tsx(487,60): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(487,113): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(488,41): error TS2304: Cannot find name 'classes'.
+src/components/academy/AcademyModals.tsx(488,100): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(489,39): error TS2304: Cannot find name 'academyGames'.
+src/components/academy/AcademyModals.tsx(500,20): error TS2304: Cannot find name 'teams'.
+src/components/academy/AcademyModals.tsx(500,60): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(500,113): error TS2304: Cannot find name 'selectedBranchForDetails'.
+src/components/academy/AcademyModals.tsx(511,8): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(513,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(514,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(516,53): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(516,89): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(517,47): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(520,56): error TS2304: Cannot find name 'setCoachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(520,82): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(520,132): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(520,147): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(520,173): error TS2304: Cannot find name 'setSelectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(520,207): error TS2304: Cannot find name 'setShowAddCoach'.
+src/components/academy/AcademyModals.tsx(520,330): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(523,54): error TS2304: Cannot find name 'setSelectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(523,185): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(534,143): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(535,143): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(536,143): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(537,148): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(537,188): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(538,20): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(538,65): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(541,24): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(552,17): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(552,50): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(556,22): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(566,36): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(569,36): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(575,22): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(575,55): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(580,98): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(603,43): error TS2304: Cannot find name 'coachDetailsStartDate'.
+src/components/academy/AcademyModals.tsx(603,83): error TS2304: Cannot find name 'setCoachDetailsStartDate'.
+src/components/academy/AcademyModals.tsx(603,168): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(607,43): error TS2304: Cannot find name 'coachDetailsEndDate'.
+src/components/academy/AcademyModals.tsx(607,81): error TS2304: Cannot find name 'setCoachDetailsEndDate'.
+src/components/academy/AcademyModals.tsx(607,164): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(613,19): error TS2304: Cannot find name 'setCoachDetailsStartDate'.
+src/components/academy/AcademyModals.tsx(616,19): error TS2304: Cannot find name 'setCoachDetailsEndDate'.
+src/components/academy/AcademyModals.tsx(620,19): error TS2304: Cannot find name 'setCoachDetailsStartDate'.
+src/components/academy/AcademyModals.tsx(621,19): error TS2304: Cannot find name 'setCoachDetailsEndDate'.
+src/components/academy/AcademyModals.tsx(627,38): error TS2304: Cannot find name 'coachDetailsStartDate'.
+src/components/academy/AcademyModals.tsx(628,36): error TS2304: Cannot find name 'coachDetailsEndDate'.
+src/components/academy/AcademyModals.tsx(631,36): error TS2304: Cannot find name 'classes'.
+src/components/academy/AcademyModals.tsx(633,101): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(636,34): error TS2304: Cannot find name 'academyGames'.
+src/components/academy/AcademyModals.tsx(638,129): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(644,54): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(650,30): error TS2304: Cannot find name 'teams'.
+src/components/academy/AcademyModals.tsx(651,43): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(652,53): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(666,33): error TS2304: Cannot find name 'coachPayments'.
+src/components/academy/AcademyModals.tsx(666,73): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(667,38): error TS2304: Cannot find name 'classes'.
+src/components/academy/AcademyModals.tsx(667,101): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(668,36): error TS2304: Cannot find name 'academyGames'.
+src/components/academy/AcademyModals.tsx(668,132): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(669,72): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(717,56): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(717,101): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(721,92): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(725,120): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(731,20): error TS2304: Cannot find name 'hasPermission'.
+src/components/academy/AcademyModals.tsx(739,36): error TS2304: Cannot find name 'coachPaymentAmount'.
+src/components/academy/AcademyModals.tsx(740,46): error TS2304: Cannot find name 'setCoachPaymentAmount'.
+src/components/academy/AcademyModals.tsx(742,72): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(747,34): error TS2304: Cannot find name 'coachPaymentAmount'.
+src/components/academy/AcademyModals.tsx(747,69): error TS2304: Cannot find name 'coachPaymentAmount'.
+src/components/academy/AcademyModals.tsx(747,100): error TS2304: Cannot find name 'coachPaymentAmount'.
+src/components/academy/AcademyModals.tsx(753,42): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(754,48): error TS2304: Cannot find name 'coachPaymentAmount'.
+src/components/academy/AcademyModals.tsx(756,38): error TS2304: Cannot find name 'currentUser'.
+src/components/academy/AcademyModals.tsx(759,31): error TS2304: Cannot find name 'setCoachPaymentAmount'.
+src/components/academy/AcademyModals.tsx(772,24): error TS2304: Cannot find name 'coachPayments'.
+src/components/academy/AcademyModals.tsx(772,64): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(776,30): error TS2304: Cannot find name 'coachPayments'.
+src/components/academy/AcademyModals.tsx(776,70): error TS2304: Cannot find name 'selectedCoachForDetails'.
+src/components/academy/AcademyModals.tsx(782,96): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(798,8): error TS2304: Cannot find name 'showAddCoach'.
+src/components/academy/AcademyModals.tsx(800,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(801,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(802,56): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(803,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(803,76): error TS2304: Cannot find name 'setShowAddCoach'.
+src/components/academy/AcademyModals.tsx(803,200): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(808,31): error TS2304: Cannot find name 'handleAddCoach'.
+src/components/academy/AcademyModals.tsx(812,45): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(812,121): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(816,44): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(816,119): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(820,54): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(820,126): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(824,41): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(824,113): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(828,41): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(828,118): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(830,10): error TS2304: Cannot find name 'academyMetadata'.
+src/components/academy/AcademyModals.tsx(834,64): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(835,75): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(835,155): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(839,41): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(839,104): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(843,46): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(843,114): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(847,83): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(851,93): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(855,44): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(858,44): error TS2304: Cannot find name 'setCoachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(858,74): error TS2304: Cannot find name 'coachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(863,8): error TS2304: Cannot find name 'coachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(869,32): error TS2304: Cannot find name 'coachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(871,15): error TS2304: Cannot find name 'setCoachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(874,64): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(880,32): error TS2304: Cannot find name 'coachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(882,15): error TS2304: Cannot find name 'setCoachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(884,63): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(890,32): error TS2304: Cannot find name 'coachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(892,15): error TS2304: Cannot find name 'setCoachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(894,62): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(897,30): error TS2304: Cannot find name 'coachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(899,13): error TS2304: Cannot find name 'setCoachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(905,8): error TS2304: Cannot find name 'coachPreviousAcademies'.
+src/components/academy/AcademyModals.tsx(909,44): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(911,39): error TS2304: Cannot find name 'coachPortalAccess'.
+src/components/academy/AcademyModals.tsx(911,73): error TS2304: Cannot find name 'setCoachPortalAccess'.
+src/components/academy/AcademyModals.tsx(914,6): error TS2304: Cannot find name 'coachPortalAccess'.
+src/components/academy/AcademyModals.tsx(918,60): error TS2304: Cannot find name 'coachAuthMethod'.
+src/components/academy/AcademyModals.tsx(918,108): error TS2304: Cannot find name 'setCoachAuthMethod'.
+src/components/academy/AcademyModals.tsx(922,60): error TS2304: Cannot find name 'coachAuthMethod'.
+src/components/academy/AcademyModals.tsx(922,105): error TS2304: Cannot find name 'setCoachAuthMethod'.
+src/components/academy/AcademyModals.tsx(926,10): error TS2304: Cannot find name 'coachAuthMethod'.
+src/components/academy/AcademyModals.tsx(928,108): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(929,138): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(932,108): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(939,44): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(939,66): error TS2304: Cannot find name 'setShowAddCoach'.
+src/components/academy/AcademyModals.tsx(939,140): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(940,37): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(940,162): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(948,8): error TS2304: Cannot find name 'showAddTeam'.
+src/components/academy/AcademyModals.tsx(950,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(951,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(952,56): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(953,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(953,76): error TS2304: Cannot find name 'setShowAddTeam'.
+src/components/academy/AcademyModals.tsx(953,199): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(958,31): error TS2304: Cannot find name 'handleAddTeam'.
+src/components/academy/AcademyModals.tsx(962,40): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(962,111): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(966,41): error TS2304: Cannot find name 'teamFormAgeCategory'.
+src/components/academy/AcademyModals.tsx(966,79): error TS2304: Cannot find name 'setTeamFormAgeCategory'.
+src/components/academy/AcademyModals.tsx(966,171): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(968,10): error TS2304: Cannot find name 'ageCategories'.
+src/components/academy/AcademyModals.tsx(973,48): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(973,132): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(975,10): error TS2304: Cannot find name 'activeCoaches'.
+src/components/academy/AcademyModals.tsx(980,53): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(980,133): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(982,10): error TS2304: Cannot find name 'activeCoaches'.
+src/components/academy/AcademyModals.tsx(987,46): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(987,119): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(989,10): error TS2304: Cannot find name 'activeStaff'.
+src/components/academy/AcademyModals.tsx(995,10): error TS2304: Cannot find name 'activeBranches'.
+src/components/academy/AcademyModals.tsx(997,75): error TS2304: Cannot find name 'teamBranchIds'.
+src/components/academy/AcademyModals.tsx(998,37): error TS2304: Cannot find name 'setTeamBranchIds'.
+src/components/academy/AcademyModals.tsx(999,20): error TS2304: Cannot find name 'setTeamBranchIds'.
+src/components/academy/AcademyModals.tsx(1005,8): error TS2304: Cannot find name 'teamBranchIds'.
+src/components/academy/AcademyModals.tsx(1008,42): error TS2304: Cannot find name 'teamPrimaryBranchId'.
+src/components/academy/AcademyModals.tsx(1008,78): error TS2304: Cannot find name 'setTeamPrimaryBranchId'.
+src/components/academy/AcademyModals.tsx(1010,14): error TS2304: Cannot find name 'activeBranches'.
+src/components/academy/AcademyModals.tsx(1010,41): error TS2304: Cannot find name 'teamBranchIds'.
+src/components/academy/AcademyModals.tsx(1016,8): error TS2304: Cannot find name 'teamBranchIds'.
+src/components/academy/AcademyModals.tsx(1017,53): error TS2304: Cannot find name 'teamBranchIds'.
+src/components/academy/AcademyModals.tsx(1022,42): error TS2304: Cannot find name 'teamFormGender'.
+src/components/academy/AcademyModals.tsx(1022,75): error TS2304: Cannot find name 'setTeamFormGender'.
+src/components/academy/AcademyModals.tsx(1022,153): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1031,82): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1032,10): error TS2304: Cannot find name 'teamPlayerIds'.
+src/components/academy/AcademyModals.tsx(1033,10): error TS2304: Cannot find name 'teamPlayerIds'.
+src/components/academy/AcademyModals.tsx(1034,21): error TS2304: Cannot find name 'allPlayers'.
+src/components/academy/AcademyModals.tsx(1039,52): error TS2304: Cannot find name 'setTeamPlayerIds'.
+src/components/academy/AcademyModals.tsx(1049,18): error TS2304: Cannot find name 'teamFormPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1050,26): error TS2304: Cannot find name 'setTeamFormPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1051,54): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1053,10): error TS2304: Cannot find name 'teamFormPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1054,128): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1055,15): error TS2304: Cannot find name 'activePlayers'.
+src/components/academy/AcademyModals.tsx(1056,20): error TS2304: Cannot find name 'teamPlayerIds'.
+src/components/academy/AcademyModals.tsx(1057,92): error TS2304: Cannot find name 'teamFormPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1059,20): error TS2304: Cannot find name 'teamFormGender'.
+src/components/academy/AcademyModals.tsx(1060,20): error TS2304: Cannot find name 'teamFormGender'.
+src/components/academy/AcademyModals.tsx(1061,20): error TS2304: Cannot find name 'teamFormAgeCategory'.
+src/components/academy/AcademyModals.tsx(1062,38): error TS2304: Cannot find name 'ageCategories'.
+src/components/academy/AcademyModals.tsx(1062,73): error TS2304: Cannot find name 'teamFormAgeCategory'.
+src/components/academy/AcademyModals.tsx(1071,22): error TS2304: Cannot find name 'setTeamPlayerIds'.
+src/components/academy/AcademyModals.tsx(1072,22): error TS2304: Cannot find name 'setTeamFormPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1080,15): error TS2304: Cannot find name 'allPlayers'.
+src/components/academy/AcademyModals.tsx(1080,39): error TS2304: Cannot find name 'teamPlayerIds'.
+src/components/academy/AcademyModals.tsx(1080,127): error TS2304: Cannot find name 'teamFormPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1086,89): error TS2304: Cannot find name 'teamFormAgeCategory'.
+src/components/academy/AcademyModals.tsx(1086,131): error TS2304: Cannot find name 'teamFormGender'.
+src/components/academy/AcademyModals.tsx(1090,44): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1090,66): error TS2304: Cannot find name 'setShowAddTeam'.
+src/components/academy/AcademyModals.tsx(1090,139): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1091,37): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1091,162): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1099,8): error TS2304: Cannot find name 'showAddPlayer'.
+src/components/academy/AcademyModals.tsx(1101,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1102,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1103,56): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1104,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1104,76): error TS2304: Cannot find name 'setSelectedPlayerMerch'.
+src/components/academy/AcademyModals.tsx(1104,104): error TS2304: Cannot find name 'setShowAddPlayer'.
+src/components/academy/AcademyModals.tsx(1104,229): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1109,31): error TS2304: Cannot find name 'handleAddPlayer'.
+src/components/academy/AcademyModals.tsx(1113,45): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1113,121): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1117,44): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1117,119): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1121,43): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1121,117): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1128,51): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1128,121): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1132,48): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1132,132): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1134,10): error TS2304: Cannot find name 'ageCategories'.
+src/components/academy/AcademyModals.tsx(1139,43): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1139,122): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1141,10): error TS2304: Cannot find name 'activeTeams'.
+src/components/academy/AcademyModals.tsx(1146,45): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1146,126): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1148,10): error TS2304: Cannot find name 'activeBranches'.
+src/components/academy/AcademyModals.tsx(1153,42): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1153,106): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1157,42): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1157,106): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1161,54): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1161,126): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1165,50): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1165,131): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1169,48): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1169,127): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1173,52): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1173,126): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1177,50): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1177,122): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1181,42): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1181,106): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1186,41): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1186,106): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1188,68): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1190,71): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1194,77): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(1195,78): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1195,157): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1199,44): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1199,66): error TS2304: Cannot find name 'setShowAddPlayer'.
+src/components/academy/AcademyModals.tsx(1199,141): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1200,37): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1200,162): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1208,8): error TS2304: Cannot find name 'showAddClass'.
+src/components/academy/AcademyModals.tsx(1210,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1211,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1213,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1213,76): error TS2304: Cannot find name 'setShowAddClass'.
+src/components/academy/AcademyModals.tsx(1213,200): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1218,31): error TS2304: Cannot find name 'handleAddClass'.
+src/components/academy/AcademyModals.tsx(1222,43): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1222,122): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1224,10): error TS2304: Cannot find name 'activeTeams'.
+src/components/academy/AcademyModals.tsx(1231,16): error TS2304: Cannot find name 'sessionBranchId'.
+src/components/academy/AcademyModals.tsx(1233,11): error TS2304: Cannot find name 'setSessionBranchId'.
+src/components/academy/AcademyModals.tsx(1234,11): error TS2304: Cannot find name 'setSessionCourtId'.
+src/components/academy/AcademyModals.tsx(1237,52): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1240,10): error TS2304: Cannot find name 'activeBranches'.
+src/components/academy/AcademyModals.tsx(1243,6): error TS2304: Cannot find name 'sessionBranchId'.
+src/components/academy/AcademyModals.tsx(1244,17): error TS2304: Cannot find name 'activeBranches'.
+src/components/academy/AcademyModals.tsx(1244,51): error TS2304: Cannot find name 'sessionBranchId'.
+src/components/academy/AcademyModals.tsx(1251,18): error TS2304: Cannot find name 'sessionCourtId'.
+src/components/academy/AcademyModals.tsx(1252,28): error TS2304: Cannot find name 'setSessionCourtId'.
+src/components/academy/AcademyModals.tsx(1254,54): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1258,23): error TS2304: Cannot find name 'activeBranches'.
+src/components/academy/AcademyModals.tsx(1258,57): error TS2304: Cannot find name 'sessionBranchId'.
+src/components/academy/AcademyModals.tsx(1266,8): error TS2304: Cannot find name 'sessionBranchId'.
+src/components/academy/AcademyModals.tsx(1267,17): error TS2304: Cannot find name 'activeBranches'.
+src/components/academy/AcademyModals.tsx(1267,51): error TS2304: Cannot find name 'sessionBranchId'.
+src/components/academy/AcademyModals.tsx(1274,25): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1276,54): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1282,54): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1282,149): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1283,10): error TS2304: Cannot find name 'activeCoaches'.
+src/components/academy/AcademyModals.tsx(1289,52): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1289,123): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1293,57): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1293,133): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1297,55): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1297,129): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1301,44): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1305,18): error TS2304: Cannot find name 'isRecurrent'.
+src/components/academy/AcademyModals.tsx(1306,26): error TS2304: Cannot find name 'setIsRecurrent'.
+src/components/academy/AcademyModals.tsx(1312,6): error TS2304: Cannot find name 'isRecurrent'.
+src/components/academy/AcademyModals.tsx(1320,20): error TS2304: Cannot find name 'recurrenceWeeks'.
+src/components/academy/AcademyModals.tsx(1321,30): error TS2304: Cannot find name 'setRecurrenceWeeks'.
+src/components/academy/AcademyModals.tsx(1322,76): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1333,44): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1333,66): error TS2304: Cannot find name 'setShowAddClass'.
+src/components/academy/AcademyModals.tsx(1333,140): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1334,37): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1334,162): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1342,8): error TS2304: Cannot find name 'showAddGame'.
+src/components/academy/AcademyModals.tsx(1344,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1345,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1347,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1347,76): error TS2304: Cannot find name 'setShowAddGame'.
+src/components/academy/AcademyModals.tsx(1347,199): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1352,31): error TS2304: Cannot find name 'handleAddGame'.
+src/components/academy/AcademyModals.tsx(1356,43): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1356,122): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1358,10): error TS2304: Cannot find name 'activeTeams'.
+src/components/academy/AcademyModals.tsx(1363,48): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1363,127): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1367,44): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1367,119): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1371,52): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1371,123): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1375,52): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1375,123): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1379,38): error TS2304: Cannot find name 'gameType'.
+src/components/academy/AcademyModals.tsx(1379,63): error TS2304: Cannot find name 'setGameType'.
+src/components/academy/AcademyModals.tsx(1379,144): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1381,10): error TS2304: Cannot find name 'academyMetadata'.
+src/components/academy/AcademyModals.tsx(1384,6): error TS2304: Cannot find name 'gameType'.
+src/components/academy/AcademyModals.tsx(1387,52): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1387,133): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1390,6): error TS2304: Cannot find name 'gameType'.
+src/components/academy/AcademyModals.tsx(1393,48): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1393,125): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1398,44): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1398,66): error TS2304: Cannot find name 'setShowAddGame'.
+src/components/academy/AcademyModals.tsx(1398,139): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1399,37): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1399,162): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1407,8): error TS2304: Cannot find name 'showAddExpense'.
+src/components/academy/AcademyModals.tsx(1409,61): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1410,54): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1411,29): error TS2304: Cannot find name 'handleAddExpense'.
+src/components/academy/AcademyModals.tsx(1412,49): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1412,174): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1416,57): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1416,132): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1417,22): error TS2304: Cannot find name 'academyMetadata'.
+src/components/academy/AcademyModals.tsx(1424,57): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1424,132): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1426,22): error TS2304: Cannot find name 'activeBranches'.
+src/components/academy/AcademyModals.tsx(1435,55): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1435,119): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1437,22): error TS2304: Cannot find name 'activeTeams'.
+src/components/academy/AcademyModals.tsx(1444,56): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1444,121): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1446,22): error TS2304: Cannot find name 'activeCoaches'.
+src/components/academy/AcademyModals.tsx(1455,59): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1455,127): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1457,22): error TS2304: Cannot find name 'suppliers'.
+src/components/academy/AcademyModals.tsx(1466,54): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1466,172): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1470,52): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1470,177): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1473,58): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1473,174): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1475,56): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1475,78): error TS2304: Cannot find name 'setShowAddExpense'.
+src/components/academy/AcademyModals.tsx(1475,153): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1476,60): error TS2304: Cannot find name 'colorMap'.
+src/components/academy/AcademyModals.tsx(1476,69): error TS2304: Cannot find name 'activeButtonColor'.
+src/components/academy/AcademyModals.tsx(1476,167): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1483,8): error TS2304: Cannot find name 'showAddPayment'.
+src/components/academy/AcademyModals.tsx(1485,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1486,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1488,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1488,76): error TS2304: Cannot find name 'setShowAddPayment'.
+src/components/academy/AcademyModals.tsx(1488,202): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1493,31): error TS2304: Cannot find name 'handleAddPayment'.
+src/components/academy/AcademyModals.tsx(1494,19): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1500,30): error TS2304: Cannot find name 'paymentPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1502,25): error TS2304: Cannot find name 'setPaymentPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1503,25): error TS2304: Cannot find name 'setPaymentPlayerId'.
+src/components/academy/AcademyModals.tsx(1505,66): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1507,22): error TS2304: Cannot find name 'paymentPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1507,46): error TS2304: Cannot find name 'paymentPlayerId'.
+src/components/academy/AcademyModals.tsx(1508,138): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1509,26): error TS2304: Cannot find name 'activePlayers'.
+src/components/academy/AcademyModals.tsx(1509,106): error TS2304: Cannot find name 'paymentPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1513,31): error TS2304: Cannot find name 'setPaymentPlayerId'.
+src/components/academy/AcademyModals.tsx(1514,31): error TS2304: Cannot find name 'setPaymentPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1516,80): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1529,41): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1529,118): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1531,10): error TS2304: Cannot find name 'academyMetadata'.
+src/components/academy/AcademyModals.tsx(1535,55): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(1536,68): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1536,92): error TS2304: Cannot find name 'paymentPlayerId'.
+src/components/academy/AcademyModals.tsx(1536,110): error TS2304: Cannot find name 'players'.
+src/components/academy/AcademyModals.tsx(1536,137): error TS2304: Cannot find name 'paymentPlayerId'.
+src/components/academy/AcademyModals.tsx(1536,231): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1540,52): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1540,165): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1544,43): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1544,126): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1545,10): error TS2304: Cannot find name 'academyMetadata'.
+src/components/academy/AcademyModals.tsx(1550,115): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1554,66): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1554,146): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1558,44): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1558,66): error TS2304: Cannot find name 'setPaymentPlayerId'.
+src/components/academy/AcademyModals.tsx(1558,90): error TS2304: Cannot find name 'setPaymentPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1558,118): error TS2304: Cannot find name 'setShowAddPayment'.
+src/components/academy/AcademyModals.tsx(1558,194): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1559,37): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1559,162): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1567,8): error TS2304: Cannot find name 'showAddSupplier'.
+src/components/academy/AcademyModals.tsx(1569,84): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1570,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1571,56): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1572,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1572,76): error TS2304: Cannot find name 'setShowAddSupplier'.
+src/components/academy/AcademyModals.tsx(1572,203): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1577,31): error TS2304: Cannot find name 'handleAddSupplier'.
+src/components/academy/AcademyModals.tsx(1579,57): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1579,158): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1580,56): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1580,155): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1583,53): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1583,145): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1586,35): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1588,64): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1591,22): error TS2304: Cannot find name 'academyMetadata'.
+src/components/academy/AcademyModals.tsx(1594,53): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1594,140): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1604,66): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1607,24): error TS2304: Cannot find name 'academyMetadata'.
+src/components/academy/AcademyModals.tsx(1613,36): error TS2304: Cannot find name 'supplierItems'.
+src/components/academy/AcademyModals.tsx(1614,27): error TS2304: Cannot find name 'setSupplierItems'.
+src/components/academy/AcademyModals.tsx(1614,48): error TS2304: Cannot find name 'supplierItems'.
+src/components/academy/AcademyModals.tsx(1623,22): error TS2304: Cannot find name 'supplierItems'.
+src/components/academy/AcademyModals.tsx(1626,62): error TS2304: Cannot find name 'setSupplierItems'.
+src/components/academy/AcademyModals.tsx(1626,79): error TS2304: Cannot find name 'supplierItems'.
+src/components/academy/AcademyModals.tsx(1639,8): error TS2304: Cannot find name 'showAddMerch'.
+src/components/academy/AcademyModals.tsx(1641,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1642,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1644,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1644,76): error TS2304: Cannot find name 'setShowAddMerch'.
+src/components/academy/AcademyModals.tsx(1644,200): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1653,28): error TS2304: Cannot find name 'merchSupplierId'.
+src/components/academy/AcademyModals.tsx(1654,38): error TS2304: Cannot find name 'setMerchSupplierId'.
+src/components/academy/AcademyModals.tsx(1655,64): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1658,22): error TS2304: Cannot find name 'activeSuppliers'.
+src/components/academy/AcademyModals.tsx(1663,31): error TS2304: Cannot find name 'handleAddMerch'.
+src/components/academy/AcademyModals.tsx(1668,37): error TS2304: Cannot find name 'setMerchItems'.
+src/components/academy/AcademyModals.tsx(1668,55): error TS2304: Cannot find name 'merchItems'.
+src/components/academy/AcademyModals.tsx(1675,19): error TS2304: Cannot find name 'merchItems'.
+src/components/academy/AcademyModals.tsx(1676,74): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1677,25): error TS2304: Cannot find name 'merchItems'.
+src/components/academy/AcademyModals.tsx(1680,43): error TS2304: Cannot find name 'setMerchItems'.
+src/components/academy/AcademyModals.tsx(1680,57): error TS2304: Cannot find name 'merchItems'.
+src/components/academy/AcademyModals.tsx(1693,54): error TS2304: Cannot find name 'merchItems'.
+src/components/academy/AcademyModals.tsx(1695,33): error TS2304: Cannot find name 'setMerchItems'.
+src/components/academy/AcademyModals.tsx(1697,84): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1705,54): error TS2304: Cannot find name 'merchItems'.
+src/components/academy/AcademyModals.tsx(1707,33): error TS2304: Cannot find name 'setMerchItems'.
+src/components/academy/AcademyModals.tsx(1709,84): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1711,33): error TS2304: Cannot find name 'academyMetadata'.
+src/components/academy/AcademyModals.tsx(1724,54): error TS2304: Cannot find name 'merchItems'.
+src/components/academy/AcademyModals.tsx(1726,33): error TS2304: Cannot find name 'setMerchItems'.
+src/components/academy/AcademyModals.tsx(1728,84): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1737,54): error TS2304: Cannot find name 'merchItems'.
+src/components/academy/AcademyModals.tsx(1739,33): error TS2304: Cannot find name 'setMerchItems'.
+src/components/academy/AcademyModals.tsx(1741,84): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1747,51): error TS2304: Cannot find name 'merchSupplierId'.
+src/components/academy/AcademyModals.tsx(1754,8): error TS2304: Cannot find name 'showAddPurchase'.
+src/components/academy/AcademyModals.tsx(1756,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1757,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1758,56): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1759,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1759,76): error TS2304: Cannot find name 'setShowAddPurchase'.
+src/components/academy/AcademyModals.tsx(1759,203): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1764,31): error TS2304: Cannot find name 'handleAddPurchase'.
+src/components/academy/AcademyModals.tsx(1770,30): error TS2304: Cannot find name 'purchaseSupplierId'.
+src/components/academy/AcademyModals.tsx(1771,40): error TS2304: Cannot find name 'setPurchaseSupplierId'.
+src/components/academy/AcademyModals.tsx(1773,66): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1776,22): error TS2304: Cannot find name 'activeSuppliers'.
+src/components/academy/AcademyModals.tsx(1783,30): error TS2304: Cannot find name 'purchaseMerchId'.
+src/components/academy/AcademyModals.tsx(1784,40): error TS2304: Cannot find name 'setPurchaseMerchId'.
+src/components/academy/AcademyModals.tsx(1786,66): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1789,24): error TS2304: Cannot find name 'merchandise'.
+src/components/academy/AcademyModals.tsx(1789,49): error TS2304: Cannot find name 'purchaseSupplierId'.
+src/components/academy/AcademyModals.tsx(1789,87): error TS2304: Cannot find name 'purchaseSupplierId'.
+src/components/academy/AcademyModals.tsx(1801,66): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1809,58): error TS2304: Cannot find name 'setPurchaseItems'.
+src/components/academy/AcademyModals.tsx(1809,79): error TS2304: Cannot find name 'purchaseItems'.
+src/components/academy/AcademyModals.tsx(1813,22): error TS2304: Cannot find name 'purchaseItems'.
+src/components/academy/AcademyModals.tsx(1820,50): error TS2304: Cannot find name 'purchaseItems'.
+src/components/academy/AcademyModals.tsx(1822,29): error TS2304: Cannot find name 'setPurchaseItems'.
+src/components/academy/AcademyModals.tsx(1824,70): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1830,50): error TS2304: Cannot find name 'purchaseItems'.
+src/components/academy/AcademyModals.tsx(1832,29): error TS2304: Cannot find name 'setPurchaseItems'.
+src/components/academy/AcademyModals.tsx(1834,70): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1842,50): error TS2304: Cannot find name 'purchaseItems'.
+src/components/academy/AcademyModals.tsx(1844,29): error TS2304: Cannot find name 'setPurchaseItems'.
+src/components/academy/AcademyModals.tsx(1846,68): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1855,50): error TS2304: Cannot find name 'purchaseItems'.
+src/components/academy/AcademyModals.tsx(1857,29): error TS2304: Cannot find name 'setPurchaseItems'.
+src/components/academy/AcademyModals.tsx(1859,68): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1861,26): error TS2304: Cannot find name 'purchaseItems'.
+src/components/academy/AcademyModals.tsx(1865,52): error TS2304: Cannot find name 'purchaseItems'.
+src/components/academy/AcademyModals.tsx(1867,31): error TS2304: Cannot find name 'setPurchaseItems'.
+src/components/academy/AcademyModals.tsx(1886,32): error TS2304: Cannot find name 'purchaseAmountPaid'.
+src/components/academy/AcademyModals.tsx(1887,42): error TS2304: Cannot find name 'setPurchaseAmountPaid'.
+src/components/academy/AcademyModals.tsx(1888,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1894,26): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(1894,54): error TS2304: Cannot find name 'purchaseItems'.
+src/components/academy/AcademyModals.tsx(1901,58): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1901,80): error TS2304: Cannot find name 'setShowAddPurchase'.
+src/components/academy/AcademyModals.tsx(1901,107): error TS2304: Cannot find name 'setPurchaseItems'.
+src/components/academy/AcademyModals.tsx(1901,174): error TS2304: Cannot find name 'setPurchaseSupplierId'.
+src/components/academy/AcademyModals.tsx(1901,201): error TS2304: Cannot find name 'setPurchaseMerchId'.
+src/components/academy/AcademyModals.tsx(1901,225): error TS2304: Cannot find name 'setPurchaseAmountPaid'.
+src/components/academy/AcademyModals.tsx(1901,301): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1902,51): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1902,176): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(1910,8): error TS2304: Cannot find name 'showAddOrder'.
+src/components/academy/AcademyModals.tsx(1912,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1913,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1914,56): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(1915,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(1915,76): error TS2304: Cannot find name 'setShowAddOrder'.
+src/components/academy/AcademyModals.tsx(1915,200): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1920,31): error TS2304: Cannot find name 'handleAddOrder'.
+src/components/academy/AcademyModals.tsx(1931,30): error TS2304: Cannot find name 'orderPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1932,40): error TS2304: Cannot find name 'setOrderPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1933,72): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1935,22): error TS2304: Cannot find name 'orderPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1935,44): error TS2304: Cannot find name 'orderPlayerId'.
+src/components/academy/AcademyModals.tsx(1936,112): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1937,26): error TS2304: Cannot find name 'activePlayers'.
+src/components/academy/AcademyModals.tsx(1937,106): error TS2304: Cannot find name 'orderPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1941,31): error TS2304: Cannot find name 'setOrderPlayerId'.
+src/components/academy/AcademyModals.tsx(1942,31): error TS2304: Cannot find name 'setOrderPlayerSearch'.
+src/components/academy/AcademyModals.tsx(1961,38): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(1961,56): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(1968,20): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(1969,35): error TS2304: Cannot find name 'merchandise'.
+src/components/academy/AcademyModals.tsx(1974,77): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(1975,26): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(1978,44): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(1978,58): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(1992,43): error TS2304: Cannot find name 'merchandise'.
+src/components/academy/AcademyModals.tsx(1993,54): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(1995,33): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(1997,84): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2000,32): error TS2304: Cannot find name 'merchandise'.
+src/components/academy/AcademyModals.tsx(2000,107): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(2010,56): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(2013,35): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(2015,86): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2026,56): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(2028,35): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(2030,86): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2047,54): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(2049,33): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(2051,84): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2060,54): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(2062,33): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(2064,84): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2069,115): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2081,54): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(2083,33): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(2099,60): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(2101,39): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(2103,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2105,36): error TS2304: Cannot find name 'orderPlayerId'.
+src/components/academy/AcademyModals.tsx(2108,56): error TS2304: Cannot find name 'allPlayers'.
+src/components/academy/AcademyModals.tsx(2108,86): error TS2304: Cannot find name 'orderPlayerId'.
+src/components/academy/AcademyModals.tsx(2109,61): error TS2304: Cannot find name 'allPlayers'.
+src/components/academy/AcademyModals.tsx(2123,58): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(2125,37): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(2127,86): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2136,58): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(2138,37): error TS2304: Cannot find name 'setOrderItems'.
+src/components/academy/AcademyModals.tsx(2140,98): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2155,24): error TS2304: Cannot find name 'orderItems'.
+src/components/academy/AcademyModals.tsx(2155,152): error TS2304: Cannot find name 'userData'.
+src/components/academy/AcademyModals.tsx(2160,32): error TS2304: Cannot find name 'orderPlayerId'.
+src/components/academy/AcademyModals.tsx(2160,49): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(2163,22): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(2173,8): error TS2304: Cannot find name 'showAddStaff'.
+src/components/academy/AcademyModals.tsx(2175,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2176,88): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2177,56): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2178,54): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(2178,76): error TS2304: Cannot find name 'setShowAddStaff'.
+src/components/academy/AcademyModals.tsx(2178,200): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2183,31): error TS2304: Cannot find name 'handleAddStaff'.
+src/components/academy/AcademyModals.tsx(2187,45): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2187,121): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2191,44): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2191,119): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2195,51): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2195,121): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2199,41): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2199,113): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2203,54): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2203,126): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2208,10): error TS2304: Cannot find name 'academyMetadata'.
+src/components/academy/AcademyModals.tsx(2210,75): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2210,110): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2219,10): error TS2304: Cannot find name 'activeBranches'.
+src/components/academy/AcademyModals.tsx(2221,82): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2221,124): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2229,44): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(2229,66): error TS2304: Cannot find name 'setShowAddStaff'.
+src/components/academy/AcademyModals.tsx(2229,140): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2230,37): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(2230,162): error TS2304: Cannot find name 'isFormSaving'.
+src/components/academy/AcademyModals.tsx(2238,8): error TS2304: Cannot find name 'showAddMeeting'.
+src/components/academy/AcademyModals.tsx(2240,61): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2241,53): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2242,29): error TS2304: Cannot find name 'handleAddMeeting'.
+src/components/academy/AcademyModals.tsx(2247,31): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2248,60): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2255,33): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2256,62): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2262,33): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2263,62): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2271,31): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2272,60): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2278,36): error TS2304: Cannot find name 'setShowAddMeeting'.
+src/components/academy/AcademyModals.tsx(2278,62): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(2279,65): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2285,40): error TS2304: Cannot find name 'colorMap'.
+src/components/academy/AcademyModals.tsx(2285,49): error TS2304: Cannot find name 'activeButtonColor'.
+src/components/academy/AcademyModals.tsx(2287,20): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2295,8): error TS2304: Cannot find name 'showAddSeminar'.
+src/components/academy/AcademyModals.tsx(2297,61): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2298,53): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2299,29): error TS2304: Cannot find name 'handleAddSeminar'.
+src/components/academy/AcademyModals.tsx(2304,31): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2305,60): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2311,31): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2312,60): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2319,33): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2320,62): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2326,33): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2327,62): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2334,31): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2335,60): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2343,26): error TS2304: Cannot find name 'seminarCoachSearch'.
+src/components/academy/AcademyModals.tsx(2344,34): error TS2304: Cannot find name 'setSeminarCoachSearch'.
+src/components/academy/AcademyModals.tsx(2345,62): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2347,18): error TS2304: Cannot find name 'seminarCoachSearch'.
+src/components/academy/AcademyModals.tsx(2348,81): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2349,22): error TS2304: Cannot find name 'activeCoaches'.
+src/components/academy/AcademyModals.tsx(2350,24): error TS2304: Cannot find name 'selectedSeminarCoachIds'.
+src/components/academy/AcademyModals.tsx(2351,78): error TS2304: Cannot find name 'seminarCoachSearch'.
+src/components/academy/AcademyModals.tsx(2354,25): error TS2304: Cannot find name 'setSelectedSeminarCoachIds'.
+src/components/academy/AcademyModals.tsx(2354,56): error TS2304: Cannot find name 'selectedSeminarCoachIds'.
+src/components/academy/AcademyModals.tsx(2355,25): error TS2304: Cannot find name 'setSeminarCoachSearch'.
+src/components/academy/AcademyModals.tsx(2364,20): error TS2304: Cannot find name 'selectedSeminarCoachIds'.
+src/components/academy/AcademyModals.tsx(2365,31): error TS2304: Cannot find name 'activeCoaches'.
+src/components/academy/AcademyModals.tsx(2368,104): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2370,62): error TS2304: Cannot find name 'setSelectedSeminarCoachIds'.
+src/components/academy/AcademyModals.tsx(2370,89): error TS2304: Cannot find name 'selectedSeminarCoachIds'.
+src/components/academy/AcademyModals.tsx(2380,36): error TS2304: Cannot find name 'setShowAddSeminar'.
+src/components/academy/AcademyModals.tsx(2380,62): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(2380,84): error TS2304: Cannot find name 'setSelectedSeminarCoachIds'.
+src/components/academy/AcademyModals.tsx(2380,116): error TS2304: Cannot find name 'setSeminarCoachSearch'.
+src/components/academy/AcademyModals.tsx(2381,65): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2387,40): error TS2304: Cannot find name 'colorMap'.
+src/components/academy/AcademyModals.tsx(2387,49): error TS2304: Cannot find name 'activeButtonColor'.
+src/components/academy/AcademyModals.tsx(2389,20): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2397,8): error TS2304: Cannot find name 'showAddWhatsAppGroup'.
+src/components/academy/AcademyModals.tsx(2399,141): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2400,55): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2402,29): error TS2304: Cannot find name 'handleAddWhatsAppGroup'.
+src/components/academy/AcademyModals.tsx(2405,50): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2405,169): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2409,50): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2409,175): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2413,57): error TS2304: Cannot find name 'editingItem'.
+src/components/academy/AcademyModals.tsx(2413,167): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2419,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2420,22): error TS2304: Cannot find name 'activeBranches'.
+src/components/academy/AcademyModals.tsx(2424,36): error TS2304: Cannot find name 'teamBranchIds'.
+src/components/academy/AcademyModals.tsx(2425,42): error TS2304: Cannot find name 'setTeamBranchIds'.
+src/components/academy/AcademyModals.tsx(2435,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2436,22): error TS2304: Cannot find name 'activeTeams'.
+src/components/academy/AcademyModals.tsx(2440,36): error TS2304: Cannot find name 'teamPlayerIds'.
+src/components/academy/AcademyModals.tsx(2441,42): error TS2304: Cannot find name 'setTeamPlayerIds'.
+src/components/academy/AcademyModals.tsx(2452,56): error TS2304: Cannot find name 'setShowAddWhatsAppGroup'.
+src/components/academy/AcademyModals.tsx(2452,88): error TS2304: Cannot find name 'setEditingItem'.
+src/components/academy/AcademyModals.tsx(2452,110): error TS2304: Cannot find name 'setTeamBranchIds'.
+src/components/academy/AcademyModals.tsx(2452,132): error TS2304: Cannot find name 'setTeamPlayerIds'.
+src/components/academy/AcademyModals.tsx(2452,253): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2453,146): error TS2304: Cannot find name 'colorMap'.
+src/components/academy/AcademyModals.tsx(2453,155): error TS2304: Cannot find name 'activeButtonColor'.
+src/components/academy/AcademyModals.tsx(2461,10): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2463,166): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2469,40): error TS2304: Cannot find name 'setBroadcastTarget'.
+src/components/academy/AcademyModals.tsx(2473,75): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2476,72): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2477,97): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2478,23): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2478,121): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2488,42): error TS2304: Cannot find name 'setBroadcastShowAll'.
+src/components/academy/AcademyModals.tsx(2489,34): error TS2304: Cannot find name 'broadcastShowAll'.
+src/components/academy/AcademyModals.tsx(2496,42): error TS2304: Cannot find name 'allWhatsAppGroups'.
+src/components/academy/AcademyModals.tsx(2497,31): error TS2304: Cannot find name 'broadcastShowAll'.
+src/components/academy/AcademyModals.tsx(2498,31): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2498,68): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2499,86): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2500,81): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2500,117): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2505,25): error TS2304: Cannot find name 'setSelectedBroadcastGroups'.
+src/components/academy/AcademyModals.tsx(2515,22): error TS2304: Cannot find name 'allWhatsAppGroups'.
+src/components/academy/AcademyModals.tsx(2517,29): error TS2304: Cannot find name 'broadcastShowAll'.
+src/components/academy/AcademyModals.tsx(2519,29): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2519,66): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2520,84): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2521,79): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2521,115): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2531,125): error TS2304: Cannot find name 'selectedBroadcastGroups'.
+src/components/academy/AcademyModals.tsx(2531,209): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2536,40): error TS2304: Cannot find name 'selectedBroadcastGroups'.
+src/components/academy/AcademyModals.tsx(2538,55): error TS2304: Cannot find name 'setSelectedBroadcastGroups'.
+src/components/academy/AcademyModals.tsx(2538,86): error TS2304: Cannot find name 'selectedBroadcastGroups'.
+src/components/academy/AcademyModals.tsx(2539,38): error TS2304: Cannot find name 'setSelectedBroadcastGroups'.
+src/components/academy/AcademyModals.tsx(2539,65): error TS2304: Cannot find name 'selectedBroadcastGroups'.
+src/components/academy/AcademyModals.tsx(2550,50): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2550,78): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2550,104): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2550,140): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2575,24): error TS2304: Cannot find name 'allWhatsAppGroups'.
+src/components/academy/AcademyModals.tsx(2582,20): error TS2304: Cannot find name 'selectedBroadcastGroups'.
+src/components/academy/AcademyModals.tsx(2585,44): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2585,72): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2585,98): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2585,134): error TS2304: Cannot find name 'broadcastTarget'.
+src/components/academy/AcademyModals.tsx(2588,29): error TS2304: Cannot find name 'selectedBroadcastGroups'.
+src/components/academy/AcademyModals.tsx(2589,41): error TS2304: Cannot find name 'allWhatsAppGroups'.
+src/components/academy/AcademyModals.tsx(2589,78): error TS2304: Cannot find name 'selectedBroadcastGroups'.
+src/components/academy/AcademyModals.tsx(2613,8): error TS2304: Cannot find name 'showAddAlert'.
+src/components/academy/AcademyModals.tsx(2618,27): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2628,52): error TS2304: Cannot find name 'setShowAddAlert'.
+src/components/academy/AcademyModals.tsx(2633,29): error TS2304: Cannot find name 'handleSendAlert'.
+src/components/academy/AcademyModals.tsx(2636,32): error TS2304: Cannot find name 'alertForm'.
+src/components/academy/AcademyModals.tsx(2636,65): error TS2304: Cannot find name 'setAlertForm'.
+src/components/academy/AcademyModals.tsx(2636,82): error TS2304: Cannot find name 'alertForm'.
+src/components/academy/AcademyModals.tsx(2636,160): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2645,40): error TS2304: Cannot find name 'alertForm'.
+src/components/academy/AcademyModals.tsx(2645,74): error TS2304: Cannot find name 'setAlertForm'.
+src/components/academy/AcademyModals.tsx(2645,91): error TS2304: Cannot find name 'alertForm'.
+src/components/academy/AcademyModals.tsx(2645,207): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2649,43): error TS2304: Cannot find name 'alertForm'.
+src/components/academy/AcademyModals.tsx(2649,79): error TS2304: Cannot find name 'setAlertForm'.
+src/components/academy/AcademyModals.tsx(2649,96): error TS2304: Cannot find name 'alertForm'.
+src/components/academy/AcademyModals.tsx(2649,219): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2652,170): error TS2304: Cannot find name 'activeButtonColor'.
+src/components/academy/AcademyModals.tsx(2661,8): error TS2304: Cannot find name 'showDeleteConfirm'.
+src/components/academy/AcademyModals.tsx(2663,83): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2664,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2666,40): error TS2304: Cannot find name 'setShowDeleteConfirm'.
+src/components/academy/AcademyModals.tsx(2666,69): error TS2304: Cannot find name 'setDeleteTarget'.
+src/components/academy/AcademyModals.tsx(2666,126): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2671,56): error TS2304: Cannot find name 'setShowDeleteConfirm'.
+src/components/academy/AcademyModals.tsx(2671,85): error TS2304: Cannot find name 'setDeleteTarget'.
+src/components/academy/AcademyModals.tsx(2671,166): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2672,48): error TS2304: Cannot find name 'executeDelete'.
+src/components/academy/AcademyModals.tsx(2679,8): error TS2304: Cannot find name 'isUpgradeModalOpen'.
+src/components/academy/AcademyModals.tsx(2681,112): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2682,79): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2684,38): error TS2304: Cannot find name 'setIsUpgradeModalOpen'.
+src/components/academy/AcademyModals.tsx(2684,117): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2694,92): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2703,101): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2714,57): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2721,8): error TS2304: Cannot find name 'showDemoDeleteConfirm'.
+src/components/academy/AcademyModals.tsx(2723,83): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2724,85): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2726,38): error TS2304: Cannot find name 'setShowDemoDeleteConfirm'.
+src/components/academy/AcademyModals.tsx(2726,102): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2731,54): error TS2304: Cannot find name 'setShowDemoDeleteConfirm'.
+src/components/academy/AcademyModals.tsx(2731,142): error TS2304: Cannot find name 'isDarkMode'.
+src/components/academy/AcademyModals.tsx(2732,56): error TS2304: Cannot find name 'removeDemoData'.
+src/components/academy/AcademyModals.tsx(2732,74): error TS2304: Cannot find name 'setShowDemoDeleteConfirm'.

@@ -1,0 +1,5 @@
+{
+  "name": "Academy Manager",
+  "description": "Comprehensive sports facility and academy management software with real-time data syncing and authentication.",
+  "requestFramePermissions": ["geolocation"]
+}

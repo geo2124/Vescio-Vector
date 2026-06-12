@@ -1,0 +1,346 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 0. Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+    
+    match /_connection_test_/{docId} { 
+      allow read: if true; 
+    }
+
+    // ===============================================================
+    // Primitive Definitions & Global Helpers
+    // ===============================================================
+
+    function isValidId(id) { 
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-.@+]+$'); 
+    }
+    
+    function incoming() { return request.resource.data; }
+    function existing() { return resource.data; }
+    
+    function isSignedIn() { 
+      return request.auth != null; 
+    }
+
+    function getAuthEmail() {
+      return (request.auth != null && request.auth.token != null && request.auth.token.email != null) 
+             ? request.auth.token.email.lower() 
+             : '';
+    }
+
+    // Role lookups
+    function getMyUserDoc() {
+      return get(/databases/$(database)/documents/academyUsers/$(getAuthEmail())).data;
+    }
+
+    function isRegisteredUser() {
+      return exists(/databases/$(database)/documents/academyUsers/$(getAuthEmail()));
+    }
+
+    function getMyRole() {
+      return getMyUserDoc().get('role', 'none');
+    }
+
+    function getMyCustomerId() {
+      return exists(/databases/$(database)/documents/academyUsers/$(getAuthEmail())) 
+        ? get(/databases/$(database)/documents/academyUsers/$(getAuthEmail())).data.get('customerId', 'none') 
+        : 'none';
+    }
+
+    function getMyBranchId() {
+      return exists(/databases/$(database)/documents/academyUsers/$(getAuthEmail())) 
+        ? get(/databases/$(database)/documents/academyUsers/$(getAuthEmail())).data.get('branchId', 'none') 
+        : 'none';
+    }
+
+    // Admins
+    function isSuperAdmin() {
+      return isSignedIn() && (
+        getAuthEmail() in ["geogo3@gmail.com", "ggdagher@gmail.com", "admin@academy.local"] ||
+        getMyRole() in ['bam_super_admin', 'bam_support']
+      );
+    }
+
+    function isAcademyAdmin() {
+      return isSuperAdmin() || (isSignedIn() && isRegisteredUser() && getMyRole() in ['admin', 'academy_admin']);
+    }
+
+    function isTechnicalDirector() {
+      return isSuperAdmin() || (isSignedIn() && isRegisteredUser() && getMyRole() == 'technical_director');
+    }
+
+    function isBranchManager(branchId) {
+      return isAcademyAdmin() || isTechnicalDirector() || (isSignedIn() && isRegisteredUser() && getMyRole() == 'branch_manager' && (branchId == 'none' || getMyBranchId() == branchId));
+    }
+
+    function isStaffMember() {
+      return isAcademyAdmin() || (isSignedIn() && isRegisteredUser() && getMyRole() in ['admin', 'academy_admin', 'branch_manager', 'coach', 'technical_director', 'staff']);
+    }
+
+    // Ownership & Multi-Tenancy
+    function isSameCustomer(data) {
+      return isSuperAdmin() || (data == null) || (data.get('customerId', 'none') == getMyCustomerId());
+    }
+
+    function isDocOwner() {
+      return isSignedIn() && existing().uid == request.auth.uid;
+    }
+
+    // ===============================================================
+    // Validation Blueprints
+    // ===============================================================
+
+    function isValidAcademyPlayer(data) {
+      return data.keys().hasAll(['firstName', 'lastName', 'dob', 'branchId', 'customerId']) &&
+             data.firstName is string && data.firstName.size() <= 100 &&
+             data.lastName is string && data.lastName.size() <= 100 &&
+             data.dob is string &&
+             data.branchId is string &&
+             data.customerId is string;
+    }
+
+    function isValidAcademyUser(data) {
+      return data.keys().hasAll(['email', 'role']) &&
+             data.email is string && data.email.size() <= 200 && data.email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$") &&
+             data.role is string && data.role.size() <= 50;
+    }
+
+    function isValidAcademyCoach(data) {
+      return data.keys().hasAll(['firstName', 'lastName', 'role', 'feePerSession', 'uid']) &&
+             data.firstName is string && data.firstName.size() <= 100 &&
+             data.lastName is string && data.lastName.size() <= 100 &&
+             data.role is string && data.role.size() <= 50 &&
+             data.uid is string && data.uid.size() <= 128;
+    }
+
+    function isValidAcademyTeam(data) {
+      return data.keys().hasAll(['name', 'ageCategory', 'headCoachId', 'uid']) &&
+             data.name is string && data.name.size() <= 100 &&
+             data.ageCategory is string && data.ageCategory.size() <= 50 &&
+             data.headCoachId is string && data.headCoachId.size() <= 128 &&
+             data.uid is string && data.uid.size() <= 128;
+    }
+
+    function isValidPracticePlan(data) {
+      return data.keys().hasAll(['coachId', 'teamId', 'sessionDate', 'status', 'uid']) &&
+             data.coachId is string && data.coachId.size() <= 128 &&
+             data.teamId is string && data.teamId.size() <= 128 &&
+             data.sessionDate is string && data.sessionDate.size() <= 20 &&
+             data.status is string && data.status in ['draft', 'submitted', 'under_review', 'approved', 'returned', 'rejected'] &&
+             data.uid is string && data.uid.size() <= 128;
+    }
+
+    function isValidGame(data) {
+      return data.keys().hasAll(['teamId', 'opponentTeam', 'gameType', 'location', 'date', 'time', 'uid']) &&
+             data.teamId is string && data.teamId.size() <= 128 &&
+             data.opponentTeam is string && data.opponentTeam.size() <= 100 &&
+             data.gameType is string && data.gameType.size() <= 50 &&
+             data.location is string && data.location.size() <= 200 &&
+             data.date is string && data.date.size() <= 20 &&
+             data.time is string && data.time.size() <= 20 &&
+             data.uid is string && data.uid.size() <= 128;
+    }
+
+    // ===============================================================
+    // Rules by Endpoint (Master Gates)
+    // ===============================================================
+
+    match /academyUsers/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && (isSuperAdmin() || isAcademyAdmin() || userId == getAuthEmail() || getAuthEmail() == existing().email.lower());
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      
+      allow create: if isSuperAdmin() || (isAcademyAdmin() && isSameCustomer(incoming())) || (
+        isSignedIn() && 
+        userId == getAuthEmail() && 
+        isValidAcademyUser(incoming()) && 
+        incoming().email.lower() == getAuthEmail()
+      );
+
+      allow update: if isSuperAdmin() || (isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming())) || (
+        isSignedIn() && 
+        isValidId(userId) && 
+        userId == getAuthEmail() && 
+        isValidAcademyUser(incoming()) &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['uid', 'name', 'completedSetup', 'setupStep', 'academyName', 'customerId', 'role', 'branchId', 'activeCustomerId', 'teamIds', 'isActive']) &&
+        incoming().email == existing().email
+      );
+
+      allow delete: if isSuperAdmin() || (isAcademyAdmin() && isSameCustomer(existing()));
+    }
+
+    match /academyCoaches/{coachId} {
+      allow get: if isSignedIn() && isValidId(coachId) && isSameCustomer(existing());
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isAcademyAdmin() && isValidAcademyCoach(incoming()) && isSameCustomer(incoming());
+      allow update: if isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(coachId) && (
+        isAcademyAdmin() || 
+        (isDocOwner() && incoming().diff(existing()).affectedKeys().hasOnly(['firstName', 'lastName', 'phone', 'passwordChanged', 'photoUrl', 'cvUrl', 'idUrl']))
+      );
+      allow delete: if isAcademyAdmin() && isSameCustomer(existing());
+    }
+
+    match /academyTeams/{teamId} {
+      allow get: if isSignedIn() && isValidId(teamId) && isSameCustomer(existing());
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if (isStaffMember() && isValidAcademyTeam(incoming()) && isSameCustomer(incoming())) || (isSignedIn() && incoming().uid == request.auth.uid && incoming().customerId == request.auth.uid && isValidAcademyTeam(incoming()));
+      allow update: if isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(teamId) && (
+        isStaffMember() && 
+        isValidAcademyTeam(incoming()) 
+      );
+      allow delete: if isBranchManager(existing().get('primaryBranchId', 'none')) && isSameCustomer(existing());
+    }
+
+    match /academyGames/{gameId} {
+      allow get: if isSignedIn() && isValidId(gameId) && isSameCustomer(existing());
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isStaffMember() && isValidGame(incoming()) && isSameCustomer(incoming());
+      allow update: if isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(gameId) && isValidGame(incoming()) && (
+        isAcademyAdmin() ||
+        (isStaffMember() && existing().status != 'completed')
+      );
+      allow delete: if isBranchManager(existing().get('branchId', 'none')) && isSameCustomer(existing());
+    }
+
+    match /academyPracticePlans/{planId} {
+      allow get: if isSignedIn() && isValidId(planId) && isSameCustomer(existing());
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isStaffMember() && isValidPracticePlan(incoming()) && isSameCustomer(incoming()) && (incoming().coachId == request.auth.uid || incoming().coachId == getAuthEmail()) && incoming().status == 'draft';
+      allow update: if isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(planId) && isValidPracticePlan(incoming()) && (
+        ( (existing().coachId == request.auth.uid || existing().coachId == getAuthEmail()) && existing().status in ['draft', 'returned'] && incoming().diff(existing()).affectedKeys().hasOnly(['objective', 'duration', 'sections', 'notes', 'attachments', 'tags', 'status', 'updatedAt']) ) ||
+        ( isTechnicalDirector() && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'feedback', 'updatedAt']) )
+      );
+      allow delete: if isSameCustomer(existing()) && (existing().coachId == request.auth.uid || existing().coachId == getAuthEmail()) && existing().status == 'draft';
+    }
+
+    // Generic Academy Collections
+    match /academyPlayers/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isStaffMember() && isSameCustomer(incoming()); 
+      allow update: if isStaffMember() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); 
+      allow delete: if isAcademyAdmin() && isSameCustomer(existing()); 
+    }
+    match /academyClasses/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isStaffMember() && isSameCustomer(incoming()); 
+      allow update: if isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId) && (isStaffMember() && incoming().diff(existing()).affectedKeys().hasOnly(['coachAttendance', 'attendance', 'status', 'date', 'startTime', 'endTime', 'location', 'description'])); 
+      allow delete: if isAcademyAdmin() && isSameCustomer(existing()); 
+    }
+    match /academyAttendance/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isStaffMember() && isSameCustomer(incoming()); 
+      allow update: if isStaffMember() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); 
+      allow delete: if isAcademyAdmin() && isSameCustomer(existing()); 
+    }
+    match /academyPayments/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isAcademyAdmin() && isSameCustomer(incoming()); 
+      allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); 
+      allow delete: if isAcademyAdmin() && isSameCustomer(existing()); 
+    }
+    match /academyMerchandise/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isSignedIn() && isSameCustomer(incoming()); 
+      allow update: if isSignedIn() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); 
+      allow delete: if isSignedIn() && isSameCustomer(existing()); 
+    }
+    match /academyMerchandisePurchases/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isSignedIn() && isSameCustomer(incoming()); 
+      allow update: if isSignedIn() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); 
+      allow delete: if isSignedIn() && isSameCustomer(existing()); 
+    }
+    match /technicalFiles/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if (isAcademyAdmin() || isTechnicalDirector()) && isSameCustomer(incoming()); 
+      allow update: if (isAcademyAdmin() || isTechnicalDirector()) && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); 
+      allow delete: if (isAcademyAdmin() || isTechnicalDirector()) && isSameCustomer(existing()); 
+    }
+    match /academyMeetings/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academySeminars/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academyEvents/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academyBranches/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()) || (isSignedIn() && incoming().customerId == request.auth.uid && incoming().uid == request.auth.uid); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academySuppliers/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isSignedIn() && isSameCustomer(incoming()); allow update: if isSignedIn() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isSignedIn() && isSameCustomer(existing()); }
+    match /staff/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academyMetadata/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /coachPayments/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isSignedIn() && isSameCustomer(incoming()); allow update: if isSignedIn() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isSignedIn() && isSameCustomer(existing()); }
+    match /academyExpenses/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isSignedIn() && isSameCustomer(incoming()); allow update: if isSignedIn() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isSignedIn() && isSameCustomer(existing()); }
+    match /academySubmissions/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academyTransactions/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academyAuditLogs/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academyInventoryMovements/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academyWhatsAppGroups/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academyRoles/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academyAgeCategories/{docId} { allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); allow list: if isSignedIn() && isSameCustomer(resource.data); allow create: if isAcademyAdmin() && isSameCustomer(incoming()); allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); allow delete: if isAcademyAdmin() && isSameCustomer(existing()); }
+    match /academySettings/{docId} { 
+      allow get: if isSignedIn() && (docId == request.auth.uid || isSameCustomer(existing()) || docId == getMyCustomerId());
+      allow list: if isSignedIn() && isSameCustomer(resource.data); // We will allow list, the CoachPortal does where query
+      allow write: if isSuperAdmin() || (isSignedIn() && docId == request.auth.uid) || (isAcademyAdmin() && docId == getMyCustomerId());
+    }
+    match /academyNotifications/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isSignedIn(); 
+      allow update: if isSignedIn() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); 
+      allow delete: if isAcademyAdmin() && isSameCustomer(existing()); 
+    }
+    match /bamExports/{docId} { allow create: if isSignedIn(); allow read, update, delete: if isSuperAdmin(); }
+
+    // BAM Global Admin Tables
+    match /bamLicenses/{docId} { 
+      allow get: if isSignedIn() && (isSuperAdmin() || resource.data.academyId == getMyCustomerId());
+      allow list: if isSignedIn() && (isSuperAdmin() || resource.data.academyId == getMyCustomerId());
+      allow write: if isSuperAdmin(); 
+    }
+    match /bamCustomers/{docId} { 
+      allow read: if isSignedIn();
+      allow write: if isSuperAdmin() || (isSignedIn() && docId == request.auth.uid); 
+    }
+    match /bamInvitations/{docId} { allow read, write: if isSuperAdmin(); }
+    match /bamPackages/{docId} { allow read: if isSignedIn(); allow write: if isSuperAdmin(); }
+    match /bamSettings/{docId} { allow read: if true; allow write: if isSuperAdmin(); }
+    match /bamVersions/{docId} { allow read: if isSignedIn(); allow write: if isSuperAdmin(); }
+    match /academySchedule/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && isSameCustomer(existing()); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isAcademyAdmin() && isSameCustomer(incoming()); 
+      allow update: if isAcademyAdmin() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); 
+      allow delete: if isAcademyAdmin() && isSameCustomer(existing()); 
+    }
+    match /academyInvoices/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && (isSameCustomer(existing()) || existing().clientId == request.auth.uid); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isSignedIn() && isSameCustomer(incoming()); 
+      allow update: if isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId) && (
+        isSignedIn() || (existing().clientId == request.auth.uid && incoming().diff(existing()).affectedKeys().hasOnly(['status']))
+      ); 
+      allow delete: if isSignedIn() && isSameCustomer(existing()); 
+    }
+    match /academyMerchandiseOrders/{docId} { 
+      allow get: if isSignedIn() && isValidId(docId) && (isSameCustomer(existing()) || existing().clientId == request.auth.uid); 
+      allow list: if isSignedIn() && isSameCustomer(resource.data);
+      allow create: if isSignedIn() && isSameCustomer(incoming()); 
+      allow update: if isSignedIn() && isSameCustomer(existing()) && isSameCustomer(incoming()) && isValidId(docId); 
+      allow delete: if isSignedIn() && isSameCustomer(existing()); 
+    }
+    match /bamLeads/{docId} { allow read, write: if isSuperAdmin(); }
+    match /bamSupportAccessLogs/{docId} { allow read, write: if isSuperAdmin(); }
+    match /bamInvoices/{docId} { allow read: if isSignedIn(); allow write: if isSuperAdmin(); }
+    match /bamAnnouncements/{docId} { allow read: if isSignedIn(); allow write: if isSuperAdmin(); }
+    match /bamAuditLogs/{docId} { allow read, write: if isSuperAdmin(); }
+    match /bamAutomationRules/{docId} { allow read, write: if isSuperAdmin(); }
+    match /bamSystemLogs/{docId} { allow read, write: if isSuperAdmin(); }
+    match /bamSubscriptions/{docId} { allow read, write: if isSuperAdmin(); }
+    match /bamFeatureFlags/{docId} { allow read, write: if isSuperAdmin(); }
+    match /bamPermissions/{docId} { allow read, write: if isSuperAdmin(); }
+  }
+}

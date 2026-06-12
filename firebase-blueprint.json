@@ -1,0 +1,483 @@
+{
+  "entities": {
+    "AcademyCoach": {
+      "title": "Academy Coach",
+      "description": "A coach in the basketball academy.",
+      "type": "object",
+      "properties": {
+        "firstName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "role": { "type": "string", "enum": ["Head Coach", "Assistant Coach"] },
+        "feePerSession": { "type": "number" },
+        "phone": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "portalAccess": { "type": "boolean" },
+        "username": { "type": "string" },
+        "password": { "type": "string" },
+        "isGmailAuth": { "type": "boolean" },
+        "passwordChanged": { "type": "boolean" },
+        "uid": { "type": "string" }
+      },
+      "required": ["firstName", "lastName", "role", "feePerSession", "uid"]
+    },
+    "AcademyTeam": {
+      "title": "Academy Team",
+      "description": "A team in the basketball academy.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "ageCategory": { "type": "string" },
+        "headCoachId": { "type": "string" },
+        "assistantCoachId": { "type": "string" },
+        "uid": { "type": "string" }
+      },
+      "required": ["name", "ageCategory", "headCoachId", "uid"]
+    },
+    "AcademyPlayer": {
+      "title": "Academy Player",
+      "description": "A youth player in the basketball academy.",
+      "type": "object",
+      "properties": {
+        "firstName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "dob": { "type": "string", "format": "date" },
+        "ageCategory": { "type": "string" },
+        "teamId": { "type": "string" },
+        "parentName": { "type": "string" },
+        "phone": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "uid": { "type": "string" }
+      },
+      "required": ["firstName", "lastName", "dob", "teamId", "parentName", "phone", "uid"]
+    },
+    "AcademyClass": {
+      "title": "Academy Class",
+      "description": "A scheduled class or practice session.",
+      "type": "object",
+      "properties": {
+        "teamId": { "type": "string" },
+        "date": { "type": "string", "format": "date" },
+        "startTime": { "type": "string" },
+        "endTime": { "type": "string" },
+        "coachIds": { "type": "array", "items": { "type": "string" } },
+        "uid": { "type": "string" }
+      },
+      "required": ["teamId", "date", "startTime", "endTime", "uid"]
+    },
+    "AcademyAttendance": {
+      "title": "Academy Attendance",
+      "description": "Attendance record for a player in a class.",
+      "type": "object",
+      "properties": {
+        "classId": { "type": "string" },
+        "playerId": { "type": "string" },
+        "status": { "type": "string", "enum": ["present", "absent", "excused"] },
+        "uid": { "type": "string" }
+      },
+      "required": ["classId", "playerId", "status", "uid"]
+    },
+    "AcademyPayment": {
+      "title": "Academy Payment",
+      "description": "Payment record for a player.",
+      "type": "object",
+      "properties": {
+        "playerId": { "type": "string" },
+        "type": { "type": "string", "enum": ["monthly", "walk-in"] },
+        "amount": { "type": "number" },
+        "date": { "type": "string", "format": "date" },
+        "sessionsIncluded": { "type": "number" },
+        "uid": { "type": "string" }
+      },
+      "required": ["playerId", "type", "amount", "date", "uid"]
+    },
+    "AcademyMerchandise": {
+      "title": "Academy Merchandise",
+      "description": "Merchandise item available for purchase.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "type": { "type": "string" },
+        "price": { "type": "number" },
+        "uid": { "type": "string" }
+      },
+      "required": ["name", "type", "price", "uid"]
+    },
+    "AcademyMerchandiseOrder": {
+      "title": "Academy Merchandise Order",
+      "description": "Order record for a player's merchandise purchase.",
+      "type": "object",
+      "properties": {
+        "playerId": { "type": "string" },
+        "merchandiseId": { "type": "string" },
+        "size": { "type": "string" },
+        "status": { "type": "string", "enum": ["paid", "pending", "delivered"] },
+        "date": { "type": "string", "format": "date" },
+        "uid": { "type": "string" }
+      },
+      "required": ["playerId", "merchandiseId", "status", "date", "uid"]
+    },
+    "AcademyGame": {
+      "title": "Academy Game",
+      "description": "A scheduled game for a team.",
+      "type": "object",
+      "properties": {
+        "teamId": { "type": "string" },
+        "opponentTeam": { "type": "string" },
+        "gameType": { "type": "string", "enum": ["friendly", "tournament"] },
+        "tournamentName": { "type": "string" },
+        "location": { "type": "string" },
+        "date": { "type": "string", "format": "date" },
+        "time": { "type": "string" },
+        "uid": { "type": "string" }
+      },
+      "required": ["teamId", "opponentTeam", "gameType", "location", "date", "time", "uid"]
+    },
+    "TechnicalFile": {
+      "title": "Technical File",
+      "description": "A file or folder in the technical section.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "type": { "type": "string", "enum": ["folder", "file", "link", "form"] },
+        "fileType": { "type": "string" },
+        "url": { "type": "string" },
+        "parentId": { "type": "string" },
+        "section": { "type": "string", "enum": ["shared", "practical"] },
+        "questions": { "type": "array" },
+        "uid": { "type": "string" }
+      },
+      "required": ["name", "type", "section", "uid"]
+    },
+    "AcademyMeeting": {
+      "title": "Academy Meeting",
+      "description": "An online meeting.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "date": { "type": "string", "format": "date" },
+        "time": { "type": "string" },
+        "link": { "type": "string" },
+        "uid": { "type": "string" }
+      },
+      "required": ["title", "date", "time", "link", "uid"]
+    },
+    "AcademySeminar": {
+      "title": "Academy Seminar",
+      "description": "A seminar setup.",
+      "type": "object",
+      "properties": {
+        "topic": { "type": "string" },
+        "lecturers": { "type": "string" },
+        "location": { "type": "string" },
+        "date": { "type": "string", "format": "date" },
+        "time": { "type": "string" },
+        "uid": { "type": "string" }
+      },
+      "required": ["topic", "lecturers", "location", "date", "time", "uid"]
+    },
+    "AcademyEvent": {
+      "title": "Academy Event",
+      "description": "A special event in the academy.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "type": { "type": "string" },
+        "date": { "type": "string", "format": "date" },
+        "endDate": { "type": "string", "format": "date" },
+        "time": { "type": "string" },
+        "location": { "type": "string" },
+        "teamIds": { "type": "array", "items": { "type": "string" } },
+        "staffIds": { "type": "array", "items": { "type": "string" } },
+        "coachIds": { "type": "array", "items": { "type": "string" } },
+        "fees": { "type": "number" },
+        "discountRange": { "type": "string" },
+        "uid": { "type": "string" }
+      },
+      "required": ["title", "type", "uid"]
+    },
+    "AcademyBranch": {
+      "title": "Academy Branch",
+      "description": "A branch of the academy.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "city": { "type": "string" },
+        "address": { "type": "string" },
+        "contactPerson": { "type": "string" },
+        "phone": { "type": "string" },
+        "schedule": { "type": "array" },
+        "uid": { "type": "string" }
+      },
+      "required": ["name", "city", "address", "uid"]
+    },
+    "AcademySupplier": {
+      "title": "Academy Supplier",
+      "description": "A supplier for the academy.",
+      "type": "object",
+      "properties": {
+        "firstName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "phone": { "type": "string" },
+        "address": { "type": "string" },
+        "uid": { "type": "string" }
+      },
+      "required": ["firstName", "lastName", "uid"]
+    },
+    "AcademySettings": {
+      "title": "Academy Settings",
+      "description": "Settings for the academy.",
+      "type": "object",
+      "properties": {
+        "isDarkMode": { "type": "boolean" },
+        "academyTitle": { "type": "string" },
+        "academyPhoto": { "type": "string" },
+        "buttonColorLight": { "type": "string" },
+        "buttonColorDark": { "type": "string" },
+        "uid": { "type": "string" }
+      },
+      "required": ["uid"]
+    },
+    "Staff": {
+      "title": "Staff",
+      "description": "A staff member of the academy.",
+      "type": "object",
+      "properties": {
+        "firstName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "dob": { "type": "string", "format": "date" },
+        "phone": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "role": { "type": "string" },
+        "branchId": { "type": "string" },
+        "uid": { "type": "string" }
+      },
+      "required": ["firstName", "lastName", "role", "uid"]
+    },
+    "AcademyMetadata": {
+      "title": "Academy Metadata",
+      "description": "Lookup data for dropdowns (roles, types, categories).",
+      "type": "object",
+      "properties": {
+        "eventTypes": { "type": "array", "items": { "type": "string" } },
+        "staffRoles": { "type": "array", "items": { "type": "string" } },
+        "coachRoles": { "type": "array", "items": { "type": "string" } },
+        "merchTypes": { "type": "array", "items": { "type": "string" } },
+        "ageCategories": { "type": "array", "items": { "type": "string" } },
+        "paymentTypes": { "type": "array", "items": { "type": "string" } },
+        "uid": { "type": "string" }
+      },
+      "required": ["uid"]
+    },
+    "CoachPayment": {
+      "title": "Coach Payment",
+      "description": "Payment record for a coach.",
+      "type": "object",
+      "properties": {
+        "coachId": { "type": "string" },
+        "amount": { "type": "number" },
+        "date": { "type": "string", "format": "date-time" },
+        "uid": { "type": "string" }
+      },
+      "required": ["coachId", "amount", "date", "uid"]
+    },
+    "AcademyPracticePlan": {
+      "title": "Academy Practice Plan",
+      "description": "Practice plan created by a coach and reviewed by technical staff.",
+      "type": "object",
+      "properties": {
+        "coachId": { "type": "string" },
+        "teamId": { "type": "string" },
+        "sessionDate": { "type": "string", "format": "date" },
+        "objective": { "type": "string" },
+        "duration": { "type": "number" },
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": { "type": "string" },
+              "content": { "type": "string" }
+            }
+          }
+        },
+        "notes": { "type": "string" },
+        "attachments": { "type": "array", "items": { "type": "string" } },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "status": { "type": "string", "enum": ["draft", "submitted", "under_review", "approved", "returned", "rejected"] },
+        "feedback": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "reviewerId": { "type": "string" },
+              "comment": { "type": "string" },
+              "createdAt": { "type": "string", "format": "date-time" },
+              "statusChangedTo": { "type": "string" }
+            }
+          }
+        },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "uid": { "type": "string" }
+      },
+      "required": ["coachId", "teamId", "sessionDate", "status", "uid"]
+    },
+    "BAMLead": {
+      "title": "BAM Lead",
+      "description": "A lead captured from the landing page contact form.",
+      "type": "object",
+      "properties": {
+        "academyName": { "type": "string" },
+        "contactPerson": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "phone": { "type": "string" },
+        "message": { "type": "string" },
+        "status": { "type": "string", "enum": ["new", "contacted", "converted"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["academyName", "contactPerson", "email", "phone", "status", "createdAt"]
+    },
+    "BAMAutomationRule": {
+      "title": "BAM Automation Rule",
+      "description": "A rule that triggers an action based on conditions.",
+      "type": "object",
+      "properties": {
+        "ruleId": { "type": "string" },
+        "trigger": { "type": "string", "enum": ["on_login", "on_action", "periodic"] },
+        "condition": { "type": "string", "description": "Logic type for the rule" },
+        "action": { "type": "string", "enum": ["show_banner", "lock_app", "log_event", "trigger_notification", "flag_academy"] },
+        "active": { "type": "boolean" },
+        "message": { "type": "string" },
+        "priority": { "type": "number" }
+      },
+      "required": ["ruleId", "trigger", "action", "active"]
+    },
+    "BAMFeatureFlag": {
+      "title": "BAM Feature Flag",
+      "description": "Global feature flags with package and academy overrides.",
+      "type": "object",
+      "properties": {
+        "featureKey": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "globalEnabled": { "type": "boolean" },
+        "packageOverrides": { "type": "object", "additionalProperties": { "type": "boolean" } },
+        "academyOverrides": { "type": "object", "additionalProperties": { "type": "boolean" } },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["featureKey", "name", "globalEnabled"]
+    },
+    "BAMPermission": {
+      "title": "BAM Permission",
+      "description": "Role and permission definitions globally or per academy.",
+      "type": "object",
+      "properties": {
+        "roleId": { "type": "string" },
+        "name": { "type": "string" },
+        "academyId": { "type": "string" },
+        "permissions": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["roleId", "name", "permissions"]
+    },
+    "AcademyUser": {
+      "title": "Academy User",
+      "description": "User profile linking authentication to role and permissions.",
+      "type": "object",
+      "properties": {
+        "customerId": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "name": { "type": "string" },
+        "firstName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "role": { "type": "string" },
+        "teamIds": { "type": "array", "items": { "type": "string" } },
+        "isActive": { "type": "boolean" },
+        "completedSetup": { "type": "boolean" },
+        "setupStep": { "type": "number" },
+        "academyName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "loyaltyPoints": { "type": "number" }
+      },
+      "required": ["email", "role"]
+    },
+    "AcademySubmission": {
+      "title": "Academy Submission",
+      "description": "A form submission or document review request.",
+      "type": "object",
+      "properties": {
+        "customerId": { "type": "string" },
+        "itemName": { "type": "string" },
+        "itemType": { "type": "string" },
+        "status": { "type": "string", "enum": ["pending", "completed", "rejected"] },
+        "date": { "type": "string", "format": "date-time" },
+        "uid": { "type": "string" }
+      },
+      "required": ["customerId", "itemName", "status", "uid"]
+    },
+    "AcademyScheduleEvent": {
+      "title": "Academy Schedule Event",
+      "description": "An event in the academy schedule (game, session, etc).",
+      "type": "object",
+      "properties": {
+        "customerId": { "type": "string" },
+        "title": { "type": "string" },
+        "type": { "type": "string", "enum": ["session", "game", "event"] },
+        "date": { "type": "string", "format": "date" },
+        "time": { "type": "string" },
+        "location": { "type": "string" },
+        "uid": { "type": "string" }
+      },
+      "required": ["customerId", "title", "type", "date", "uid"]
+    },
+    "AcademyInvoice": {
+      "title": "Academy Invoice",
+      "description": "An invoice for academy fees or merchandise.",
+      "type": "object",
+      "properties": {
+        "clientId": { "type": "string" },
+        "customerId": { "type": "string" },
+        "amount": { "type": "number" },
+        "description": { "type": "string" },
+        "status": { "type": "string", "enum": ["paid", "pending", "overdue"] },
+        "date": { "type": "string", "format": "date" },
+        "uid": { "type": "string" }
+      },
+      "required": ["clientId", "amount", "status", "date", "uid"]
+    }
+  },
+  "firestore": {
+    "/academyUsers": { "schema": "AcademyUser", "description": "Academy user roles and profiles map" },
+    "/academyCoaches": { "schema": "AcademyCoach", "description": "Academy coaches collection" },
+    "/academyTeams": { "schema": "AcademyTeam", "description": "Academy teams collection" },
+    "/academyPlayers": { "schema": "AcademyPlayer", "description": "Academy players collection" },
+    "/academyClasses": { "schema": "AcademyClass", "description": "Academy classes collection" },
+    "/academyAttendance": { "schema": "AcademyAttendance", "description": "Academy attendance collection" },
+    "/academyPayments": { "schema": "AcademyPayment", "description": "Academy payments collection" },
+    "/academyMerchandise": { "schema": "AcademyMerchandise", "description": "Academy merchandise catalog" },
+    "/academyMerchandiseOrders": { "schema": "AcademyMerchandiseOrder", "description": "Academy merchandise orders" },
+    "/academyGames": { "schema": "AcademyGame", "description": "Academy games collection" },
+    "/technicalFiles": { "schema": "TechnicalFile", "description": "Technical files and folders" },
+    "/academyMeetings": { "schema": "AcademyMeeting", "description": "Academy online meetings" },
+    "/academySeminars": { "schema": "AcademySeminar", "description": "Academy seminars" },
+    "/academyEvents": { "schema": "AcademyEvent", "description": "Academy events collection" },
+    "/academyBranches": { "schema": "AcademyBranch", "description": "Academy branches collection" },
+    "/academySuppliers": { "schema": "AcademySupplier", "description": "Academy suppliers collection" },
+    "/academySettings": { "schema": "AcademySettings", "description": "Academy settings collection" },
+    "/staff": { "schema": "Staff", "description": "Staff collection" },
+    "/academyMetadata": { "schema": "AcademyMetadata", "description": "Academy metadata collection" },
+    "/coachPayments": { "schema": "CoachPayment", "description": "Coach payments collection" },
+    "/academyPracticePlans": { "schema": "AcademyPracticePlan", "description": "Practice plans collection" },
+    "/academySubmissions": { "schema": "AcademySubmission", "description": "Technical submissions and reviews" },
+    "/academySchedule": { "schema": "AcademyScheduleEvent", "description": "Consolidated academy schedule" },
+    "/academyInvoices": { "schema": "AcademyInvoice", "description": "Academy billing and invoices" },
+    "/bamLeads": { "schema": "BAMLead", "description": "BAM sales leads" },
+    "/bamAutomationRules": { "schema": "BAMAutomationRule", "description": "BAM global automation rules" },
+    "/bamFeatureFlags": { "schema": "BAMFeatureFlag", "description": "BAM feature flags" },
+    "/bamPermissions": { "schema": "BAMPermission", "description": "BAM role permissions" }
+  }
+}
